@@ -139,6 +139,98 @@ nav {
     box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
 }
 
+.btn-sm {
+    padding: 8px 16px;
+    font-size: 0.9rem;
+}
+
+.repo-container {
+    background: #282a36;
+    border-radius: 10px;
+    color: #f8f8f2;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    margin-top: 30px;
+}
+
+.repo-header {
+    background: #44475a;
+    padding: 15px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #6272a4;
+}
+
+.repo-breadcrumb {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 1.1rem;
+}
+
+.repo-breadcrumb span {
+    font-weight: bold;
+    color: #ff79c6;
+}
+
+.file-list {
+    padding: 10px 0;
+}
+
+.file-item {
+    padding: 12px 25px;
+    display: grid;
+    grid-template-columns: 30px 1fr 2fr;
+    align-items: center;
+    border-bottom: 1px solid #44475a;
+    transition: background 0.2s;
+    cursor: pointer;
+    text-decoration: none;
+    color: inherit;
+}
+
+.file-item:last-child {
+    border-bottom: none;
+}
+
+.file-item:hover {
+    background: #44475a;
+}
+
+.file-item i {
+    font-size: 1.1rem;
+}
+
+.file-item .fa-folder { color: #8be9fd; }
+.file-item .fa-html5 { color: #ff5555; }
+.file-item .fa-css3-alt { color: #8be9fd; }
+.file-item .fa-js { color: #f1fa8c; }
+
+.file-name {
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 600;
+}
+
+.file-info {
+    color: #6272a4;
+    font-size: 0.9rem;
+    text-align: right;
+}
+
+.repo-stats {
+    background: #44475a;
+    padding: 15px 25px;
+    font-size: 0.9rem;
+}
+
+.lang-tag {
+    display: inline-block;
+    padding: 2px 8px;
+    background: #6272a4;
+    border-radius: 12px;
+    margin-left: 10px;
+    font-size: 0.8rem;
+}
+
 .section {
     padding: 80px 0;
 }
